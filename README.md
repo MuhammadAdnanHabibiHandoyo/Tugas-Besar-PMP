@@ -66,3 +66,8 @@ src/
 Data.xlsx           Excel workbook
 platformio.ini      PlatformIO configuration
 ```
+
+## Team
+
+- Muhammad Adnan Habibi Handoyo
+- Jesswinder Singh
